@@ -1,4 +1,5 @@
 streamlit
 numpy
-scipy.stats
-matplotlib.pyplots
+scipy
+
+matplotlib
